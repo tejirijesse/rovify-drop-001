@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f1f1ef">
+  <meta name="description" content="ROVIFY DROP 001 — a proposed 26-product performance and lifestyle catalog.">
+  <title>ROVIFY — DROP 001</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Geist+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="boot" aria-hidden="true"><span>DROP 001</span></div>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Rovify Drop 001 home">
+      <img src="assets/rovify-wordmark-black.png" alt="ROVIFY">
+    </a>
+    <nav aria-label="Primary navigation">
+      <button class="filter-trigger" type="button" aria-expanded="false">FILTER</button>
+      <a href="#manifesto">INFO</a>
+      <button class="bag" type="button">LIST <span id="listCount">0</span></button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-meta"><span>PROPOSED COLLECTION</span><span>26 PRODUCTS</span></div>
+      <h1>DROP<br>001</h1>
+      <div class="hero-bottom">
+        <p>COURT / PERFORMANCE / LIFE</p>
+        <p class="status"><i></i> CONCEPT CATALOG</p>
+      </div>
+    </section>
+
+    <section class="filter-panel" aria-label="Catalog filters">
+      <button class="active" data-filter="all">ALL <span>26</span></button>
+      <button data-filter="court">COURT <span>5</span></button>
+      <button data-filter="performance">PERFORMANCE <span>4</span></button>
+      <button data-filter="lifestyle">LIFESTYLE <span>11</span></button>
+      <button data-filter="accessories">ACCESSORIES <span>5</span></button>
+      <button data-filter="footwear">FOOTWEAR <span>1</span></button>
+    </section>
+
+    <section class="catalog" id="catalog" aria-live="polite"></section>
+
+    <section class="manifesto" id="manifesto">
+      <p class="eyebrow">DROP STRATEGY / 001</p>
+      <h2>START<br>WHERE THE<br>GAME STARTS.</h2>
+      <div class="strategy-grid">
+        <p>This is the proposed ROVIFY product catalog, not a confirmed manufacturing order.</p>
+        <p>First commercial priority: basketball, hoodies, women’s performance and essential accessories.</p>
+        <p>Footwear remains in development until performance testing is complete.</p>
+      </div>
+      <img src="assets/now-it-counts.png" alt="Now It Counts." class="tagline">
+    </section>
+  </main>
+
+  <dialog id="productDialog">
+    <button class="close" type="button" aria-label="Close product details">CLOSE</button>
+    <div class="dialog-visual"><div class="shape"></div></div>
+    <div class="dialog-copy">
+      <p class="dialog-code"></p>
+      <h2 class="dialog-name"></h2>
+      <p class="dialog-status"></p>
+      <p class="dialog-note">This item is part of the proposed DROP 001 catalog. Final materials, colors, specifications and availability are subject to development and manufacturing approval.</p>
+      <button class="add" type="button">ADD TO INTEREST LIST</button>
+    </div>
+  </dialog>
+
+  <footer>
+    <img src="assets/rovify-wordmark-white.png" alt="ROVIFY">
+    <div><span>DROP 001</span><span>NOW IT COUNTS.</span><span>© 2026 ROVIFY</span></div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
